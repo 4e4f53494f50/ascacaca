@@ -5,7 +5,7 @@ extern		CreateFileA:PROC
 extern		ReadFile:PROC
 
 ;assemble and link
-;ml64 withmem.asm /c /Zi
+;ml64 withoutmem.asm /c /Zi
 ;link.exe withMem.obj /SUBSYSTEM:CONSOLE /ENTRY:MAIN /STACK:0x88000000,0x88000000 /DEBUG
 ;end assemble and link
 
