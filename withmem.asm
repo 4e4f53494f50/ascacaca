@@ -132,8 +132,8 @@ mov		DWORD PTR[rsp + 36], 128
 mov		DWORD PTR[rsp + 40], 0                                       
 call	CreateFileA
 
-test	rax, rax
-jz		cfa_fail
+cmp		rax, -1
+je		cf_failed
 
 mov		rcx, rax
 lea		rdx, [rsp + 2000h]
@@ -142,8 +142,8 @@ lea		r9,  [rsp + 998h]
 mov		QWORD PTR[rsp + 32], 0
 call	ReadFile
 
-mov		r9, [rsp + 998h]
-test	r9, r9
+mov		r9d, [rsp + 998h]
+test	r9d, r9d
 jz		rf_fail
 
 
