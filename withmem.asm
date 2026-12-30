@@ -294,8 +294,7 @@ area:
 		vpaddusb	ymm12, ymm12, ymm0
 		vpshufb		ymm12, ymm9, ymm12
 		vpor		ymm10, ymm10, ymm12
-		
-		vpor		ymm10, ymm10, ymm13
+
 		
 vmovdqa		YMMWORD PTR[rbx], ymm10
 
